@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dani Abizar Ahmad</h1>
-<h3 align="center">Data Scientist | AI Enthusiast | Machine Learning Specialist</h3>
+<h3 align="center">Software Developer | Data Scientist | AI Enthusiast | Machine Learning Specialist</h3>
 
 <p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=daniabizar&label=Profile%20views&color=0e75b6&style=flat" alt="daniabizar" />
