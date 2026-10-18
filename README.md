@@ -1,78 +1,88 @@
-<h1 align="center">Hi 👋, I'm Dani Abizar Ahmad</h1>
-<h3 align="center">Software Developer | Data Scientist | AI Enthusiast | Machine Learning Specialist</h3>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=daniabizar&label=Profile%20views&color=0e75b6&style=flat" alt="daniabizar" />
+<h1 align="center">Dani Abizar Ahmad</h1>
+
+<p align="center">
+  <strong>AI Engineer (Data Platform) @ Protelindo</strong><br />
+  Building practical AI applications at the intersection of LLMs, data, and software engineering.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/daniabizar/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/daniabizar">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:daniabizar.44@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
-### 🌱 About Me
+## About Me
 
-I’m a **Data Scientist** with a strong background in **Machine Learning** and **AI**. Currently, I’m interning at **PT Pertamina (Persero)**, where I work on developing **AI-driven solutions** to optimize procurement and market intelligence workflows. Passionate about using **data** to create impactful **real-world solutions**.
+I'm an AI Engineer at **Protelindo**, working on AI applications and data platforms. My current work includes building **Snowflake-integrated AI Agents**, preparing data sources, monitoring agent cost and performance, and improving solutions based on user feedback.
 
-- **Learning:** Continuously working on **deep learning** and **AI applications**.
-- **Skills:** **Python**, **Machine Learning**, **Data Science**, **AI Models**, **TensorFlow**, **PyTorch**.
-- **Goal:** Apply my skills to create scalable AI solutions and improve business decision-making.
+Previously, I worked on AI and data projects at **PT Pertamina (Persero)**, **BRIN**, and **Telkom University**, with experience spanning Retrieval-Augmented Generation (RAG), computer vision, Natural Language Processing (NLP), and predictive analytics.
 
----
+I'm especially interested in building AI systems that are **grounded in quality data, maintainable, and useful in real business workflows**—not just demos.
 
-### 💼 Current Work
-- **Intern** at **PT Pertamina (Persero)**  
-  Developing **AI-powered chatbots** and predictive systems for procurement automation. Boosted data retrieval efficiency by **40%** with **LLM Gemini** and **RAG (Retrieval-Augmented Generation)**.
+## Focus Areas
 
----
+- **AI Engineering:** AI Agents, LLM applications, Retrieval-Augmented Generation (RAG)
+- **Machine Learning:** NLP, computer vision, predictive analytics, model experimentation
+- **Data & Software Engineering:** Python, SQL, Snowflake, Go, backend development, REST APIs
 
-### 🧑‍💻 Key Projects
+## Selected Projects & Research
 
-- **AI-Powered Product Research Automation:**  
-  Developed an intelligent agent that automates procurement research, reducing research time by **40%**.
+### RAG-Based Procurement Document Assistant
+Developed an internal chatbot prototype to search and summarize procurement documents and journals using RAG, enabling **40% faster insight retrieval**.
 
-- **Enhanced Recommendation System (Published in IEEE):**  
-  Improved recommendation accuracy by **30%** using deep learning + sentiment analysis.
+### Underwater Fish Detection — BRIN
+Designed a YOLO-based computer vision model for underwater fish classification, improving model accuracy from **70% to 88%**. Also built data preprocessing and annotation workflows using Roboflow.
 
-- **Object Detection on Tuna's Species Underwater:**  
-  Designed and deployed a **YOLO-based object detection** model to detect different tuna species, improving model performance by **88%**.
+### Fake News Detection — Telkom University
+Developed a **Bi-LSTM-based NLP model** for fake news detection, achieving **89% accuracy**.
 
----
+### Enhanced Recommendation Systems for Tripadvisor
+Researched a recommendation system combining **Deep Matrix Factorization and sentiment analysis**. The work was published through **IEEE in 2025**.
 
-### 🛠️ Technologies & Tools
+### TaskFlow API
+Built a Go-based task-management REST API featuring JWT authentication, PostgreSQL, Docker, and a responsive dashboard for task CRUD operations, filtering, and real-time statistics.
 
-- **Languages:**  
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" /></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" /></a>
-  <a href="https://golang.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40" /></a>
-  
-- **Frameworks & Libraries:**  
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40" /></a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40" /></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40" /></a>
+[Explore my repositories →](https://github.com/daniabizar?tab=repositories)
 
-- **Database & Tools:**  
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" /></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40" /></a>
+## Tech Stack
 
----
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+</p>
 
-### 📈 GitHub Stats
+## Education & Recognition
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=daniabizar&show_icons=true&locale=en&layout=compact)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daniabizar&show_icons=true&locale=en)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=daniabizar)
+- **B.Sc. in Informatics**, Telkom University (2021–2025)
+- **GPA:** 3.73/4.00 — *Cum Laude*
+- **Funded Team**, Program Kreativitas Mahasiswa — Video Gagasan Konstruktif (PKM-VGK), 2023
+- **Finalist**, GEMASTIK Smart City Division, 2023
 
----
+## GitHub Stats
 
-### 📫 How to Reach Me
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=daniabizar&show_icons=true&rank_icon=github&hide_border=true" alt="Dani's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniabizar&layout=compact&langs_count=6&hide_border=true" alt="Most used languages" />
+</p>
+
+## Let's Connect
+
+I'm always happy to connect and exchange ideas about **AI Engineering, machine learning, data platforms, and software development**.
+
+- **LinkedIn:** [linkedin.com/in/daniabizar](https://www.linkedin.com/in/daniabizar/)
 - **Email:** [daniabizar.44@gmail.com](mailto:daniabizar.44@gmail.com)
-- **LinkedIn:** [Dani Abizar Ahmad](https://linkedin.com/in/daniabizar)
-- **GitHub:** [daniabizar](https://github.com/daniabizar)
-
----
-
-### ⚡ Fun Fact
-
-When I’m not working on AI projects, I love to explore new **machine learning models** and experiment with real-time data-driven applications. I also enjoy staying updated on the latest **AI research** to continuously improve my knowledge.
-
----
-
+- **GitHub:** [github.com/daniabizar](https://github.com/daniabizar)
